@@ -1,4 +1,5 @@
 :root{
+     --background: url('https://github.com/leite77/resimm/blob/main/image2.png');
      --activetext-colour: white;
  
      --primary1-colour: red;
